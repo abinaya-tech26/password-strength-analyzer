@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2ZX8CrVGqoTiKFc4ch-jtLhz-3KXvHAe_l_zX9ezy9Q0mnIWjF712N7KcHl8gyssYLIYAT50n8sGMJSuFgN_CGBItQWf-VLYocAVowux1V44J53XaK1UZoKG2LB_kmUl3DuQ9uu4owTPFYpbiqiKPyl8BnVo3ZcJPVm_O5hKboZDt3NI-eCfCkkjavQ/s950/how-to-create-strong-passwords.jpeg");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 470px;
+    max-height: 100vh;
+    overflow-y: auto;
+    background: #fff;
+    padding: 14px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    position: absolute;
+    right: 100px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+h1{
+    text-align:center;
+    color:#1f3c88;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+    font-size:15px;
+    line-height:1.6;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 45px 14px 15px;
+    font-size:16px;
+    border:2px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    transition:.3s;
+}
+
+.input-box input:focus{
+    border-color:#1f3c88;
+}
+
+.input-box i{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#555;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#1f3c88;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#0d2c6b;
+}
+
+#strengthResult{
+    margin-top:20px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.requirements{
+    margin-top:25px;
+}
+
+.requirements h3{
+    color:#1f3c88;
+    margin-bottom:10px;
+}
+
+.requirements ul{
+    list-style:none;
+}
+
+.requirements li{
+    padding:8px 0;
+    color:#555;
+    font-size:15px;
+    border-bottom:1px solid #eee;
+}
+
+@media(max-width:480px){
+
+    .container{
+        width:90%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+}
+
+/* Progress Bar */
+
+.progress-container{
+    width:100%;
+    height:12px;
+    background:#e5e5e5;
+    border-radius:10px;
+    margin-top:20px;
+    overflow:hidden;
+}
+
+#progressBar{
+    width:0%;
+    height:100%;
+    background:red;
+    border-radius:10px;
+    transition:0.5s ease;
+}

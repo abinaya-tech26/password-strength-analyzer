@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyzer</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome (Eye Icon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🔐Password Strength Analyzer</h1>
+         <p class="subtitle">
+             Analyze your password security and get 
+             instant feedback to create a stronger password.
+        </p>
+
+        <!-- Password Input -->
+        <div class="input-box">
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password">
+
+            <i class="fa-solid fa-eye" id="togglePassword"></i>
+        </div>
+
+        <!-- Check Button -->
+        <button id="checkBtn">
+            Analyze Password
+        </button>
+
+        <div class="progress-container">
+
+             <div id="progressBar"></div>
+
+        </div>
+
+        <!-- Strength Result -->
+        <div id="strengthResult"></div>
+
+        <!-- Password Requirements -->
+        <div class="requirements">
+
+            <h3>Password Requirements</h3>
+
+            <ul>
+                <li id="length">✔ Minimum 8 characters</li>
+                <li id="uppercase">✔ At least one Uppercase letter (A-Z)</li>
+                <li id="lowercase">✔ At least one Lowercase letter (a-z)</li>
+                <li id="number">✔ At least one Number (0-9)</li>
+                <li id="special">✔ At least one Special Character (@,#,$,!,%,&)</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
